@@ -1,0 +1,230 @@
+{
+  "am": {
+    "css": {
+      "intro": [
+        {
+          "id": 1,
+          "title": "Ի՞նչ է CSS-ը",
+          "text": "CSS-ը (Cascading Style Sheets) օգտագործվում է վեբ էջերի տեսքը ձևավորելու համար։",
+          "examples": [
+            { "description": "Տեքստի հիմնական գույնի սահմանում", "code": "body { color: #333; }" },
+            { "description": "Ֆոնի գույնի փոփոխություն", "code": "body { background-color: #f0f0f0; }" },
+            { "description": "Տառատեսակի սահմանում ամբողջ էջի համար", "code": "body { font-family: sans-serif; }" }
+          ]
+        }
+      ],
+      "selectors": [
+        {
+          "id": 1,
+          "title": "Սելեկտորներ",
+          "text": "Սելեկտորները ընտրում են HTML էլեմենտները՝ ոճավորման համար։",
+          "examples": [
+            { "description": "Թեգ սելեկտոր (բոլոր p-երի համար)", "code": "p { color: red; }" },
+            { "description": "Դասի սելեկտոր (class)", "code": ".button { padding: 10px; }" },
+            { "description": "ID սելեկտոր (եզակի էլեմենտ)", "code": "#main-title { font-weight: bold; }" }
+          ]
+        }
+      ],
+      "colors": [
+        {
+          "id": 1,
+          "title": "Գույներ",
+          "text": "CSS-ում կարող ենք փոխել տեքստի և ֆոնի գույնը։",
+          "examples": [
+            { "description": "Տեքստի գույնը անունով", "code": "h1 { color: blue; }" },
+            { "description": "Ֆոնի գույնը HEX կոդով", "code": "div { background-color: #ff5733; }" },
+            { "description": "Թափանցիկ գույն (RGBA)", "code": "header { background: rgba(0,0,0,0.5); }" }
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "id": 1,
+          "title": "Տառատեսակներ",
+          "text": "Կառավարում է տեքստի տեսքը, չափը և հաստությունը։",
+          "examples": [
+            { "description": "Տառաչափի սահմանում", "code": "p { font-size: 18px; }" },
+            { "description": "Տեքստի հաստացում", "code": "span { font-weight: 700; }" },
+            { "description": "Տեքստի շեղում (italic)", "code": "i { font-style: italic; }" }
+          ]
+        }
+      ],
+      "boxModel": [
+        {
+          "id": 1,
+          "title": "Box Model",
+          "text": "Յուրաքանչյուր էլեմենտ ունի margin, border, padding և content։",
+          "examples": [
+            { "description": "Ներքին հեռավորություն (padding)", "code": "div { padding: 15px; }" },
+            { "description": "Արտաքին հեռավորություն (margin)", "code": "section { margin: 20px; }" },
+            { "description": "Շրջանակի սահմանում (border)", "code": "img { border: 2px solid black; }" }
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "id": 1,
+          "title": "Flexbox",
+          "text": "Օգնում է դասավորել էլեմենտները տարածության մեջ։",
+          "examples": [
+            { "description": "Էլեմենտների հավասարեցում կենտրոնում", "code": ".box { display: flex; justify-content: center; }" },
+            { "description": "Սյունակային դասավորություն", "code": "nav { display: flex; flex-direction: column; }" },
+            { "description": "Տարածության բաշխում էլեմենտների միջև", "code": ".menu { display: flex; justify-content: space-between; }" }
+          ]
+        }
+      ]
+    }
+  },
+  "ru": {
+    "css": {
+      "intro": [
+        {
+          "id": 1,
+          "title": "Что такое CSS",
+          "text": "CSS используется для оформления внешнего вида веб-страниц.",
+          "examples": [
+            { "description": "Установка основного цвета текста", "code": "body { color: #333; }" },
+            { "description": "Изменение цвета фона", "code": "body { background-color: #f0f0f0; }" },
+            { "description": "Установка шрифта для всей страницы", "code": "body { font-family: sans-serif; }" }
+          ]
+        }
+      ],
+      "selectors": [
+        {
+          "id": 1,
+          "title": "Селекторы",
+          "text": "Селекторы выбирают HTML-элементы для стилизации.",
+          "examples": [
+            { "description": "Селектор тега (для всех p)", "code": "p { color: red; }" },
+            { "description": "Селектор класса", "code": ".button { padding: 10px; }" },
+            { "description": "Селектор ID (уникальный элемент)", "code": "#main-title { font-weight: bold; }" }
+          ]
+        }
+      ],
+      "colors": [
+        {
+          "id": 1,
+          "title": "Цвета",
+          "text": "В CSS можно изменять цвет текста и фона.",
+          "examples": [
+            { "description": "Цвет текста по названию", "code": "h1 { color: blue; }" },
+            { "description": "Цвет фона через HEX-код", "code": "div { background-color: #ff5733; }" },
+            { "description": "Прозрачный цвет (RGBA)", "code": "header { background: rgba(0,0,0,0.5); }" }
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "id": 1,
+          "title": "Шрифты",
+          "text": "Управление видом, размером и жирностью текста.",
+          "examples": [
+            { "description": "Установка размера шрифта", "code": "p { font-size: 18px; }" },
+            { "description": "Жирность текста", "code": "span { font-weight: 700; }" },
+            { "description": "Курсивное начертание", "code": "i { font-style: italic; }" }
+          ]
+        }
+      ],
+      "boxModel": [
+        {
+          "id": 1,
+          "title": "Блочная модель",
+          "text": "Каждый элемент состоит из margin, border, padding и content.",
+          "examples": [
+            { "description": "Внутренний отступ (padding)", "code": "div { padding: 15px; }" },
+            { "description": "Внешний отступ (margin)", "code": "section { margin: 20px; }" },
+            { "description": "Рамка (border)", "code": "img { border: 2px solid black; }" }
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "id": 1,
+          "title": "Flexbox",
+          "text": "Помогает располагать элементы в пространстве.",
+          "examples": [
+            { "description": "Выравнивание элементов по центру", "code": ".box { display: flex; justify-content: center; }" },
+            { "description": "Расположение в колонку", "code": "nav { display: flex; flex-direction: column; }" },
+            { "description": "Распределение пространства между элементами", "code": ".menu { display: flex; justify-content: space-between; }" }
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "css": {
+      "intro": [
+        {
+          "id": 1,
+          "title": "What is CSS",
+          "text": "CSS is used to style the appearance of web pages.",
+          "examples": [
+            { "description": "Setting base text color", "code": "body { color: #333; }" },
+            { "description": "Changing background color", "code": "body { background-color: #f0f0f0; }" },
+            { "description": "Setting font family for the whole page", "code": "body { font-family: sans-serif; }" }
+          ]
+        }
+      ],
+      "selectors": [
+        {
+          "id": 1,
+          "title": "Selectors",
+          "text": "Selectors choose HTML elements for styling.",
+          "examples": [
+            { "description": "Tag selector (for all p)", "code": "p { color: red; }" },
+            { "description": "Class selector", "code": ".button { padding: 10px; }" },
+            { "description": "ID selector (unique element)", "code": "#main-title { font-weight: bold; }" }
+          ]
+        }
+      ],
+      "colors": [
+        {
+          "id": 1,
+          "title": "Colors",
+          "text": "CSS can change text and background colors.",
+          "examples": [
+            { "description": "Text color by name", "code": "h1 { color: blue; }" },
+            { "description": "Background color via HEX code", "code": "div { background-color: #ff5733; }" },
+            { "description": "Transparent color (RGBA)", "code": "header { background: rgba(0,0,0,0.5); }" }
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "id": 1,
+          "title": "Fonts",
+          "text": "Controls the appearance, size, and weight of text.",
+          "examples": [
+            { "description": "Setting font size", "code": "p { font-size: 18px; }" },
+            { "description": "Font weight", "code": "span { font-weight: 700; }" },
+            { "description": "Italic text", "code": "i { font-style: italic; }" }
+          ]
+        }
+      ],
+      "boxModel": [
+        {
+          "id": 1,
+          "title": "Box Model",
+          "text": "Every element consists of margin, border, padding, and content.",
+          "examples": [
+            { "description": "Inner spacing (padding)", "code": "div { padding: 15px; }" },
+            { "description": "Outer spacing (margin)", "code": "section { margin: 20px; }" },
+            { "description": "Border definition", "code": "img { border: 2px solid black; }" }
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "id": 1,
+          "title": "Flexbox",
+          "text": "Helps to align and layout elements.",
+          "examples": [
+            { "description": "Aligning elements in center", "code": ".box { display: flex; justify-content: center; }" },
+            { "description": "Column layout", "code": "nav { display: flex; flex-direction: column; }" },
+            { "description": "Space between elements", "code": ".menu { display: flex; justify-content: space-between; }" }
+          ]
+        }
+      ]
+    }
+  }
+}
